@@ -1,3 +1,4 @@
+```mermaid
 flowchart LR
   Pharmacist -- "medicine batches, sales, prescription checks" --> P[Pharmacy Management System]
   P -- "medicine availability, receipt" --> Pharmacist
@@ -7,6 +8,7 @@ flowchart LR
   P -- "purchase orders" --> Supplier
   Customer -- "medicine purchases, prescriptions" --> P
   P -- "receipt" --> Customer
+```
 
 Part 1: Medicines
 1. Add a New Medicine & Batch
