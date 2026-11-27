@@ -9,6 +9,11 @@ flowchart LR
   Customer -->|medicine purchases, prescriptions| P
   P -->|receipt| Customer
 ```
+## Four-Part Split
+1. **Medicines** (Medicine list, batches, expiry dates) — Balen
+2. **Sales** (Cart, prescription check, receipt) — Balen
+3. **Suppliers** (Purchase orders, receiving stock) — Payraw
+4. **Reports** (Expiring soon, low stock, daily sales) — Payraw
 
 Part 1: Medicines
 1. Add a New Medicine & Batch
