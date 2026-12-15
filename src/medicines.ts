@@ -24,10 +24,12 @@ export const medicine:Med [] = [
 
 export function addMedicineBatch(list:Med[],newMed:Med):Med[]{
     return list.reduce<Med[]>((acc, item) => {
-        acc.push(item);
-        return acc;
-    }, [newMed]);
+        acc.push(item); 
+        return acc;},
+        [newMed]);
 }
+
+
 
 
 //secoud user story
@@ -47,11 +49,7 @@ export function searchmedicines(list:Med[],search:string, status:string):Med[] {
         return matcheStatus && matchesSearh;
     });
 }
-const searrch = searchmedicines(medicine,"","availlable");
-const result = viewMedicines(medicine);
 
-console.log(result); 
-console.log(searrch);
 
 
 export function EditMedicines(list:Med[], id: number, update:Partial<Med>): Med[] {
@@ -64,8 +62,7 @@ export function EditMedicines(list:Med[], id: number, update:Partial<Med>): Med[
 }
 
 
-const upatee = EditMedicines(medicine, 2, {quantity: 90, price: 22000,name:"Amox"} );
-console.log(upatee)
+
 
 
 
@@ -86,6 +83,6 @@ export function OldExpiry(expiryDate: string):boolean {
 
 } 
 
-console.log("Past date (01-01-2023):", OldExpiry("01-01-2023"));
+
 
 
